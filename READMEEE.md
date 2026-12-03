@@ -48,10 +48,3 @@
 </table>
 
 <sub>All merged PRs: <a href="https://github.com/search?q=is%3Apr+author%3A0x5t4l1n+is%3Amerged+-user%3A0x5t4l1n&type=pullrequests">is:pr author:0x5t4l1n is:merged</a></sub>
-
----
-
-<p align="center">
-  <a href="https://buymeacoffee.com/stalin143"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" /></a>
-  <a href="https://paypal.me/stalinS143"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" /></a>
-</p>
