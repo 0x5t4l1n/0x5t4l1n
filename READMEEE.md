@@ -23,64 +23,36 @@
 
 ---
 
-## 🔐 CVEs
+## ⚡ CVEs
 
-Full write-ups live in [0x5t4l1n/CVE](https://github.com/0x5t4l1n/CVE).
+**16 CVEs** · 10 discovered and reported, 6 fixed · full write-ups in [0x5t4l1n/CVE](https://github.com/0x5t4l1n/CVE)
 
-### Discovered and reported
+### 🔎 Discovered and reported
 
-| CVE | Product | Issue | Severity |
-|-----|---------|-------|----------|
-| [CVE-2026-9506](https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-9506.md) | Webkul Bagisto | Path traversal | High (8.7) |
-| [CVE-2026-19412](https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-19412.md) | CP Plus CP-XR-DE21-S router | Hardcoded credentials | High |
-| [CVE-2026-29905](https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-29905.md) | Kirby CMS | Persistent DoS via malformed image upload | Medium |
-| [CVE-2026-41037](https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-41037.md) | Quantum Networks router | Missing rate limiting | High (8.7) |
-| [CVE-2026-41039](https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-41039.md) | Quantum Networks router | Information disclosure | High (8.7) |
-| [CVE-2026-42290](https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-42290.md) | protobufjs | `pbts` command injection via unsanitized file paths | High |
-| [CVE-2026-45152](https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-45152.md) | uniget | Command injection via unsafe `tool.Check` execution | High |
-| [CVE-2026-55061](https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-55061.md) | uniget CLI | Command injection via the `EDITOR` environment variable | Moderate |
-| [CVE-2026-55062](https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-55062.md) | uniget CLI | Path traversal via hook filename | Moderate |
-| [CVE-2026-59924](https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-59924.md) | Mistune | Arbitrary file read via path traversal | Medium (5.9) |
+<table>
+<tr><td><img src="https://github.com/bagisto.png?size=40" width="16" height="16" align="absmiddle"/> <b>Bagisto</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-9506.md">CVE-2026-9506</a><br/><code>Path traversal</code><br/><sub>High 8.7</sub></td><td>📡 <b>CP Plus Router</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-19412.md">2026-19412</a><br/><code>Hardcoded credentials</code><br/><sub>High</sub></td><td><img src="https://github.com/getkirby.png?size=40" width="16" height="16" align="absmiddle"/> <b>Kirby CMS</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-29905.md">2026-29905</a><br/><code>Image upload DoS</code><br/><sub>Medium</sub></td><td>📡 <b>Quantum Networks</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-41037.md">2026-41037</a><br/><code>Missing rate limiting</code><br/><sub>High 8.7</sub></td><td>📡 <b>Quantum Networks</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-41039.md">2026-41039</a><br/><code>Information disclosure</code><br/><sub>High 8.7</sub></td></tr>
+<tr><td><img src="https://github.com/protobufjs.png?size=40" width="16" height="16" align="absmiddle"/> <b>protobufjs</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-42290.md">CVE-2026-42290</a><br/><code>pbts command injection</code><br/><sub>High</sub></td><td><img src="https://github.com/uniget-org.png?size=40" width="16" height="16" align="absmiddle"/> <b>uniget</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-45152.md">2026-45152</a><br/><code>Command injection</code><br/><sub>High</sub></td><td><img src="https://github.com/uniget-org.png?size=40" width="16" height="16" align="absmiddle"/> <b>uniget</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-55061.md">2026-55061</a><br/><code>EDITOR cmd injection</code><br/><sub>Moderate</sub></td><td><img src="https://github.com/uniget-org.png?size=40" width="16" height="16" align="absmiddle"/> <b>uniget</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-55062.md">2026-55062</a><br/><code>Hook path traversal</code><br/><sub>Moderate</sub></td><td><img src="https://github.com/lepture.png?size=40" width="16" height="16" align="absmiddle"/> <b>Mistune</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/reported/CVE-2026-59924.md">2026-59924</a><br/><code>Arbitrary file read</code><br/><sub>Medium 5.9</sub></td></tr>
+</table>
 
-### Fixed by me
+### 🛠️ Fixed by me
 
-| CVE | Product | Issue | Severity |
-|-----|---------|-------|----------|
-| [CVE-2026-32138](https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-32138.md) | Nexulean website | API key exposure | High |
-| [CVE-2026-41575](https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-41575.md) | IP Reputation Checker | DOM-based XSS | Moderate |
-| [CVE-2026-41900](https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-41900.md) | OpenLearnX | RCE via sandbox escape | High |
-| [CVE-2026-44720](https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-44720.md) | OpenLearnX | Authentication bypass, JWT signature verification disabled | Moderate |
-| [CVE-2026-48097](https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-48097.md) | NexTOR IP Changer | PATH injection leading to arbitrary command execution | High |
-| [CVE-2026-48098](https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-48098.md) | NexTOR IP Changer | Unsafe use of `sudo` and `shell=True` | High |
+<table>
+<tr><td><img src="https://github.com/Nexulean.png?size=40" width="16" height="16" align="absmiddle"/> <b>Nexulean</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-32138.md">CVE-2026-32138</a><br/><code>API key exposure</code><br/><sub>High</sub></td><td><img src="https://github.com/0x5t4l1n.png?size=40" width="16" height="16" align="absmiddle"/> <b>IP Reputation</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-41575.md">2026-41575</a><br/><code>DOM-based XSS</code><br/><sub>Moderate</sub></td><td><img src="https://github.com/th30d4y.png?size=40" width="16" height="16" align="absmiddle"/> <b>OpenLearnX</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-41900.md">2026-41900</a><br/><code>Sandbox escape RCE</code><br/><sub>High</sub></td></tr>
+<tr><td><img src="https://github.com/th30d4y.png?size=40" width="16" height="16" align="absmiddle"/> <b>OpenLearnX</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-44720.md">CVE-2026-44720</a><br/><code>JWT auth bypass</code><br/><sub>Moderate</sub></td><td><img src="https://github.com/0x5t4l1n.png?size=40" width="16" height="16" align="absmiddle"/> <b>NexTOR</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-48097.md">2026-48097</a><br/><code>PATH injection</code><br/><sub>High</sub></td><td><img src="https://github.com/0x5t4l1n.png?size=40" width="16" height="16" align="absmiddle"/> <b>NexTOR</b> <a href="https://github.com/0x5t4l1n/CVE/blob/main/patches/CVE-2026-48098.md">2026-48098</a><br/><code>sudo / shell=True</code><br/><sub>High</sub></td></tr>
+</table>
 
 ---
 
-## 🚀 Merged pull requests in major projects
+## ⚡ OPEN-SOURCE CONTRIBUTIONS
 
-Merged upstream into well-known projects and organizations, ordered by project size.
+**14 pull requests merged across leading engineering organisations**
 
-| Project | Stars | Merged PR | What changed |
-|---------|------:|-----------|--------------|
-| [**Kestra**](https://github.com/kestra-io/kestra) | 30k | [#21418](https://github.com/kestra-io/kestra/pull/21418) | Stop pagination resetting to page 1 in embed mode |
-| [**Bagisto**](https://github.com/bagisto/bagisto) | 28k | [#11463](https://github.com/bagisto/bagisto/pull/11463) | Show a notice with a link when no tax rates exist on the Tax Category form |
-| [**osquery**](https://github.com/osquery/osquery) | 23k | [#9193](https://github.com/osquery/osquery/pull/9193) | Test server now acknowledges carve block requests |
-| [**OpenTelemetry Collector Contrib**](https://github.com/open-telemetry/opentelemetry-collector-contrib) (CNCF) | 5k | [#51955](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51955) | `dockerstats` receiver: keep `=` in container env var values |
-| [**Subsurface**](https://github.com/subsurface/subsurface) | 3k | [#5036](https://github.com/subsurface/subsurface/pull/5036) | Remember dive list column order between sessions |
-| [**Beanie**](https://github.com/BeanieODM/beanie) | 2.7k | [#1345](https://github.com/BeanieODM/beanie/pull/1345) | `Not` accepts `bool` in expression type hints like the other logical operators |
-| [**OWASP pytm**](https://github.com/OWASP/pytm) | 1.2k | [#370](https://github.com/OWASP/pytm/pull/370) | Describe controls and explain model properties |
-| [**tox-dev/platformdirs**](https://github.com/tox-dev/platformdirs) | 1k | [#643](https://github.com/tox-dev/platformdirs/pull/643) | Pin relative isolation roots in the testing helpers |
-| [**tox-dev/filelock**](https://github.com/tox-dev/filelock) | 1k | [#878](https://github.com/tox-dev/filelock/pull/878) | Skip `mkdir` on a nested acquire |
-| [**OWASP cve-lite-cli**](https://github.com/OWASP/cve-lite-cli) | 800 | [#1351](https://github.com/OWASP/cve-lite-cli/pull/1351) | Test coverage for prereleases in wildcard and union ranges |
-| [**AMD ROCm**](https://github.com/ROCm/rocm-systems) | 580 | [#13671](https://github.com/ROCm/rocm-systems/pull/13671) | `rocm-smi-lib`: keep valid CU occupancy on mixed-GPU hosts |
-| [**Uber**](https://github.com/uber/grafana-dash-gen) `grafana-dash-gen` | 530 | [#146](https://github.com/uber/grafana-dash-gen/pull/146) · [#147](https://github.com/uber/grafana-dash-gen/pull/147) · [#148](https://github.com/uber/grafana-dash-gen/pull/148) | Default time range in alert `onQuery`, chained graph targets, `ExternalLink` options |
-| [**Uber**](https://github.com/uber/geojson2h3) `geojson2h3` | 250 | [#53](https://github.com/uber/geojson2h3/pull/53) | Honor `ensureOutput` for FeatureCollections |
-| [**Kubernetes SIGs**](https://github.com/kubernetes-sigs/inference-perf) `inference-perf` | 280 | [#692](https://github.com/kubernetes-sigs/inference-perf/pull/692) | Return after each `yield from` branch in `get_data` |
-| [**jDocMunch MCP**](https://github.com/jgravelle/jdocmunch-mcp) | 200 | [#212](https://github.com/jgravelle/jdocmunch-mcp/pull/212) | Harden `is_secret_file` with common credential files the denylist missed |
-| [**mloda**](https://github.com/mloda-ai/mloda) | 100 | [#1143](https://github.com/mloda-ai/mloda/pull/1143) | Stop `get_required_join_uuids` creating ghost keys on lookup |
-| [**kmscon/libtsm**](https://github.com/kmscon/libtsm) | 35 | [#72](https://github.com/kmscon/libtsm/pull/72) | Add missing NULL checks and `SHL_EXPORT`, fix an out-of-bounds read |
-| [**Salesforce**](https://github.com/salesforce/evalon) `evalon` | — | [#17](https://github.com/salesforce/evalon/pull/17) | Rename `tool_trace` to `tool_interactions` in the Python example |
+<table>
+<tr><td><img src="https://github.com/kestra-io.png?size=40" width="16" height="16" align="absmiddle"/> <b>Kestra</b> <a href="https://github.com/kestra-io/kestra/pull/21418">#21418</a><br/><code>Orchestration platform</code></td><td><img src="https://github.com/bagisto.png?size=40" width="16" height="16" align="absmiddle"/> <b>Bagisto</b> <a href="https://github.com/bagisto/bagisto/pull/11463">#11463</a><br/><code>eCommerce</code></td><td><img src="https://github.com/osquery.png?size=40" width="16" height="16" align="absmiddle"/> <b>osquery</b> <a href="https://github.com/osquery/osquery/pull/9193">#9193</a><br/><code>OS instrumentation</code></td><td><img src="https://github.com/open-telemetry.png?size=40" width="16" height="16" align="absmiddle"/> <b>OpenTelemetry</b> <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51955">#51955</a><br/><code>Collector Contrib</code></td><td><img src="https://github.com/subsurface.png?size=40" width="16" height="16" align="absmiddle"/> <b>Subsurface</b> <a href="https://github.com/subsurface/subsurface/pull/5036">#5036</a><br/><code>Divelog</code></td></tr>
+<tr><td><img src="https://github.com/uber.png?size=40" width="16" height="16" align="absmiddle"/> <b>Uber</b> <a href="https://github.com/uber/grafana-dash-gen/pull/146">#146</a> <a href="https://github.com/uber/grafana-dash-gen/pull/147">#147</a> <a href="https://github.com/uber/grafana-dash-gen/pull/148">#148</a> <a href="https://github.com/uber/geojson2h3/pull/53">#53</a><br/><code>grafana-dash-gen · geojson2h3</code></td><td><img src="https://github.com/kubernetes-sigs.png?size=40" width="16" height="16" align="absmiddle"/> <b>Kubernetes SIGs</b> <a href="https://github.com/kubernetes-sigs/inference-perf/pull/692">#692</a><br/><code>inference-perf</code></td><td><img src="https://github.com/ROCm.png?size=40" width="16" height="16" align="absmiddle"/> <b>AMD</b> <a href="https://github.com/ROCm/rocm-systems/pull/13671">#13671</a><br/><code>ROCm Systems</code></td><td><img src="https://github.com/salesforce.png?size=40" width="16" height="16" align="absmiddle"/> <b>Salesforce</b> <a href="https://github.com/salesforce/evalon/pull/17">#17</a><br/><code>evalon</code></td><td><img src="https://github.com/OWASP.png?size=40" width="16" height="16" align="absmiddle"/> <b>OWASP</b> <a href="https://github.com/OWASP/pytm/pull/370">#370</a> <a href="https://github.com/OWASP/cve-lite-cli/pull/1351">#1351</a><br/><code>pytm · cve-lite-cli</code></td></tr>
+</table>
 
-Every merged PR: [`is:pr author:0x5t4l1n is:merged`](https://github.com/search?q=is%3Apr+author%3A0x5t4l1n+is%3Amerged+-user%3A0x5t4l1n&type=pullrequests)
+<sub>Every merged PR: <a href="https://github.com/search?q=is%3Apr+author%3A0x5t4l1n+is%3Amerged+-user%3A0x5t4l1n&type=pullrequests">is:pr author:0x5t4l1n is:merged</a></sub>
 
 ---
 
