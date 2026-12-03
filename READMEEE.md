@@ -1,8 +1,7 @@
 <h1 align="center">Stalin S · 0x5t4l1n</h1>
 
 <p align="center">
-  Security Researcher · AI Engineer · Open-source contributor<br/>
-  <a href="https://github.com/OWASP">@OWASP</a> · <a href="https://github.com/ideaboxai">@ideaboxai</a>
+  Security Researcher · AI Engineer · Open-source contributor
 </p>
 
 <p align="center">
