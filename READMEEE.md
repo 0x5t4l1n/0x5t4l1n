@@ -1,9 +1,7 @@
 <h1 align="center">Stalin S · 0x5t4l1n</h1>
 
 <p align="center">
-  <a href="https://github.com/0x5t4l1n">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=4ECDC4&center=true&vCenter=true&width=620&height=36&lines=Security+Researcher;AI+Engineer;Open-source+contributor;12+CVEs+%C2%B7+14+merged+PRs+in+top+projects" alt="Security Researcher, AI Engineer, Open-source contributor" />
-  </a>
+  Security Researcher · AI Engineer · Open-source contributor
 </p>
 
 <p align="center">
