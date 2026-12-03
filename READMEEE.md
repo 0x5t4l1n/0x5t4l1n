@@ -17,6 +17,10 @@
 
 ---
 
+<p align="center">
+  <img src="./assets/road.svg" width="100%" alt="Animated road: a car and bikes carry my merged pull requests and CVEs along the road"/>
+</p>
+
 ## ⚡ CVEs
 
 <table width="100%">
