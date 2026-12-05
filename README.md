@@ -1,7 +1,7 @@
 <h1 align="center">Stalin S · 0x5t4l1n</h1>
 
 <p align="center">
-  Security Researcher · AI Engineer · Open-source contributor
+  Security Researcher · AI Engineer · Open-Source Contributor
 </p>
 
 <p align="center">
@@ -33,13 +33,13 @@
 
 ---
 
-## ⚡ OPEN-SOURCE CONTRIBUTIONS
+## ⚡ SELECTED UPSTREAM CONTRIBUTIONS
 
 <table width="100%">
-<tr><th colspan="4" align="left"><img src="./assets/spacer.svg" width="1200" height="1"/><br/><b>14 pull requests merged across leading engineering organisations</b></th></tr>
+<tr><th colspan="4" align="left"><img src="./assets/spacer.svg" width="1200" height="1"/><br/><b>14 selected merged pull requests across established open-source projects.</b></th></tr>
 <tr><td width="25%"><img src="https://github.com/kestra-io.png?size=40" width="16" height="16" align="absmiddle"/> <b>Kestra</b> <a href="https://github.com/kestra-io/kestra/pull/21418">#21418</a><br/><code>kestra</code></td><td width="25%"><img src="https://github.com/bagisto.png?size=40" width="16" height="16" align="absmiddle"/> <b>Bagisto</b> <a href="https://github.com/bagisto/bagisto/pull/11463">#11463</a><br/><code>bagisto</code></td><td width="25%"><img src="https://github.com/osquery.png?size=40" width="16" height="16" align="absmiddle"/> <b>osquery</b> <a href="https://github.com/osquery/osquery/pull/9193">#9193</a><br/><code>osquery</code></td><td width="25%"><img src="https://github.com/open-telemetry.png?size=40" width="16" height="16" align="absmiddle"/> <b>OpenTelemetry</b> <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/51955">#51955</a><br/><code>collector-contrib</code></td></tr>
 <tr><td width="25%"><img src="https://github.com/subsurface.png?size=40" width="16" height="16" align="absmiddle"/> <b>Subsurface</b> <a href="https://github.com/subsurface/subsurface/pull/5036">#5036</a><br/><code>subsurface</code></td><td width="25%"><img src="https://github.com/uber.png?size=40" width="16" height="16" align="absmiddle"/> <b>Uber</b> <a href="https://github.com/uber/grafana-dash-gen/pull/146">#146</a> <a href="https://github.com/uber/grafana-dash-gen/pull/147">#147</a> <a href="https://github.com/uber/grafana-dash-gen/pull/148">#148</a><br/><code>grafana-dash-gen</code></td><td width="25%"><img src="https://github.com/uber.png?size=40" width="16" height="16" align="absmiddle"/> <b>Uber</b> <a href="https://github.com/uber/geojson2h3/pull/53">#53</a><br/><code>geojson2h3</code></td><td width="25%"><img src="https://github.com/kubernetes-sigs.png?size=40" width="16" height="16" align="absmiddle"/> <b>Kubernetes SIGs</b> <a href="https://github.com/kubernetes-sigs/inference-perf/pull/692">#692</a><br/><code>inference-perf</code></td></tr>
 <tr><td width="25%"><img src="https://github.com/ROCm.png?size=40" width="16" height="16" align="absmiddle"/> <b>AMD</b> <a href="https://github.com/ROCm/rocm-systems/pull/13671">#13671</a><br/><code>rocm-systems</code></td><td width="25%"><img src="https://github.com/salesforce.png?size=40" width="16" height="16" align="absmiddle"/> <b>Salesforce</b> <a href="https://github.com/salesforce/evalon/pull/17">#17</a><br/><code>evalon</code></td><td width="25%"><img src="https://github.com/OWASP.png?size=40" width="16" height="16" align="absmiddle"/> <b>OWASP</b> <a href="https://github.com/OWASP/pytm/pull/370">#370</a><br/><code>pytm</code></td><td width="25%"><img src="https://github.com/OWASP.png?size=40" width="16" height="16" align="absmiddle"/> <b>OWASP</b> <a href="https://github.com/OWASP/cve-lite-cli/pull/1351">#1351</a><br/><code>cve-lite-cli</code></td></tr>
 </table>
 
-<sub>All merged PRs: <a href="https://github.com/search?q=is%3Apr+author%3A0x5t4l1n+is%3Amerged+-user%3A0x5t4l1n&type=pullrequests">is:pr author:0x5t4l1n is:merged</a></sub>
+<sub>View upstream merged PRs: <a href="https://github.com/search?q=is%3Apr+author%3A0x5t4l1n+is%3Amerged+-user%3A0x5t4l1n&type=pullrequests">View on GitHub ↗</a></sub>
