@@ -3,11 +3,6 @@
 <p align="center">
   Security Researcher · AI Engineer · Open-Source Contributor
 </p>
-
-<p align="center">
-  <a href="https://w4nn4d13.in"><img src="https://img.shields.io/badge/Website-w4nn4d13.in-4ECDC4?style=for-the-badge" /></a>
-  <a href="https://www.linkedin.com/in/stalin-s-a310882a0/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
 <p align="center">
   <a href="https://chat.w4nn4d13.tech"><img src="https://img.shields.io/badge/IRC-0x5t4l1n-7289da?style=for-the-badge&logo=wechat&logoColor=white" /></a>
   <a href="https://aur.archlinux.org/account/5t4l1n"><img src="https://img.shields.io/badge/AUR-5t4l1n-1793d1?style=for-the-badge&logo=arch-linux&logoColor=white" /></a>
