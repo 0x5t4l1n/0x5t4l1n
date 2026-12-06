@@ -13,7 +13,7 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3A0x5t4l1n+is%3Amerged+-user%3A0x5t4l1n&type=pullrequests"><img src="./assets/road.svg" width="100%" alt="Animated road: a car and bikes carry my merged pull requests and CVEs along the road"/></a>
+  <a href="https://github.com/0x5t4l1n/CVE"><img src="./assets/emergent-intelligence-profile.svg" width="100%" alt="Stalin S — Build. Break. Evolve. Animated vulnerability research network"/></a>
 </p>
 
 ## ⚡ CVEs
